@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "npm": "^12.2.2",
+    "npm": "^12.2.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
